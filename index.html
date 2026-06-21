@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intermediate Mock Middle-Exam (Version B)</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            background-color: #f0f4f8;
+            color: #2c3e50;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+        h1 {
+            text-align: center;
+            color: #1a365d;
+            border-bottom: 3px solid #0284c7;
+            padding-bottom: 12px;
+            margin-top: 0;
+        }
+        .exercise {
+            margin-bottom: 35px;
+            padding: 25px;
+            background: #f8fafc;
+            border-left: 6px solid #0284c7;
+            border-radius: 6px;
+        }
+        .exercise-title {
+            font-weight: 700;
+            font-size: 1.15em;
+            color: #1a365d;
+            margin-bottom: 15px;
+        }
+        .q-item {
+            margin-bottom: 15px;
+        }
+        input[type="text"] {
+            padding: 8px 12px;
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+            font-size: 14px;
+            width: 180px;
+            transition: all 0.2s;
+        }
+        input[type="text"]:focus {
+            outline: none;
+            border-color: #0284c7;
+            box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.15);
+        }
+        .wide-input {
+            width: 400px !important;
+        }
+        .med-input {
+            width: 240px !important;
+        }
+        .radio-group {
+            margin-left: 20px;
+            margin-top: 6px;
+        }
+        .radio-option {
+            margin-right: 20px;
+            display: inline-block;
+            cursor: pointer;
+        }
+        .mark-display {
+            font-weight: bold;
+            color: #64748b;
+            margin-top: 15px;
+            font-size: 0.95em;
+        }
+        .btn-container {
+            margin-top: 15px;
+        }
+        button {
+            padding: 9px 18px;
+            background-color: #0284c7;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: 600;
+            transition: background 0.2s;
+            margin-right: 8px;
+        }
+        button:hover {
+            background-color: #0369a1;
+        }
+        .answer-key {
+            display: none;
+            margin-top: 15px;
+            padding: 15px;
+            background-color: #e0f2fe;
+            border-radius: 6px;
+            color: #0369a1;
+            border: 1px solid #bae6fd;
+        }
+        .answer-key ul {
+            margin: 0;
+            padding-left: 20px;
+        }
+        .correct { background-color: #d1fae5 !important; border-color: #34d399 !important; }
+        .incorrect { background-color: #fee2e2 !important; border-color: #f87171 !important; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Intermediate Mock Middle-Exam (Version B)</h1>
+
+    <!-- EXERCISE 1: MULTIPLE CHOICE -->
+    <div class="exercise">
+        <div class="exercise-title">1. Choose the correct option (A, B, or C).</div>
+        
+        <div class="q-item">
+            1. We _______________________ TV when we __________________ a strange noise outside.
+            <div class="radio-group">
+                <label class="radio-option"><input type="radio" name="q1_1" value="A"> A) were watching / heard</label>
+                <label class="radio-option"><input type="radio" name="q1_1" value="B"> B) watched / were hearing</label>
+                <label class="radio-option"><input type="radio" name="q1_1" value="C"> C) were watched / heard</label>
+            </div>
+        </div>
+        
+        <div class="q-item">
+            2. He ________________________ an email while his colleague __________________.
+            <div class="radio-group">
+                <label class="radio-option"><input type="radio" name="q1_2" value="A"> A) sent / spoke</label>
+                <label class="radio-option"><input type="radio" name="q1_2" value="B"> B) was sending / spoke</label>
+                <label class="radio-option"><input type="radio" name="q1_2" value="C"> C) was sending / was speaking</label>
+            </div>
+        </div>
+
+        <div class="q-item">
+            3. I ________ breakfast when the delivery driver ________.
+            <div class="radio-group">
+                <label class="radio-option"><input type="radio" name="q1_3" value="A"> A) ate / knocked</label>
+                <label class="radio-option"><input type="radio" name="q1_3" value="B"> B) was having / knocked</label>
+                <label class="radio-option"><input type="radio" name="q1_3" value="C"> C) was having / was knocking</label>
+            </div>
+        </div>
+
+        <div class="q-item">
+            4. She ________ to work when it suddenly ________ snowing.
+            <div class="radio-group">
+                <label class="radio-option"><input type="radio" name="q1_4" value="A"> A) drove / was starting</label>
+                <label class="radio-option"><input type="radio" name="q1_4" value="B"> B) was driving / started</label>
+                <label class="radio-option"><input type="radio" name="q1_4" value="C"> C) was driven / started</label>
+            </div>
+        </div>
+
+        <div class="q-item">
+            5. The children ________ a book while their parents ________.
+            <div class="radio-group">
+                <label class="radio-option"><input type="radio" name="q1_5" value="A"> A) read / cooked</label>
+                <label class="radio-option"><input type="radio" name="q1_5" value="B"> B) were reading / cooked</label>
+                <label class="radio-option"><input type="radio" name="q1_5" value="C"> C) were reading / were cooking</label>
+            </div>
+        </div>
+
+        <div class="mark-display">Mark: <span id="mark1">_</span>/5</div>
+        <div class="btn-container">
+            <button onclick="checkEx1()">Check Answers</button>
+            <button onclick="toggleAnswer('ans1')">Show/Hide Answers</button>
+        </div>
+        <div class="answer-key" id="ans1">
+            <strong>Answers:</strong>
+            <ul>
+                <li>1. A (were watching / heard)</li>
+                <li>2. C (was sending / was speaking)</li>
+                <li>3. B (was having / knocked)</li>
+                <li>4. B (was driving / started)</li>
+                <li>5. C (were reading / were cooking)</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- EXERCISE 2: PAST PERFECT VS PAST SIMPLE -->
+    <div class="exercise">
+        <div class="exercise-title">2. Complete the sentences using Past Perfect and Past Simple.</div>
+        <div class="q-item">1. When the taxi <input type="text" id="ex2_1_1"> (arrive), we <input type="text" id="ex2_1_2" class="med-input"> (already / pack) our bags.</div>
+        <div class="q-item">2. He <input type="text" id="ex2_2_1" class="med-input"> (not finish) the report before he <input type="text" id="ex2_2_2"> (leave) the office.</div>
+        <div class="q-item">3. I <input type="text" id="ex2_3_1" class="med-input"> (never try) sushi before I <input type="text" id="ex2_3_2"> (visit) Tokyo.</div>
+        <div class="q-item">4. After they <input type="text" id="ex2_4_1" class="med-input"> (buy) the tickets, they <input type="text" id="ex2_4_2"> (enter) the cinema.</div>
+        <div class="q-item">5. She <input type="text" id="ex2_5_1"> (be) upset because she <input type="text" id="ex2_5_2" class="med-input"> (not pass) the driving test.</div>
+
+        <div class="mark-display">Mark: <span id="mark2">_</span>/5</div>
+        <div class="btn-container">
+            <button onclick="checkEx2()">Check Answers</button>
+            <button onclick="toggleAnswer('ans2')">Show/Hide Answers</button>
+        </div>
+        <div class="answer-key" id="ans2">
+            <strong>Answers:</strong>
+            <ul>
+                <li>1. arrived | had already packed</li>
+                <li>2. had not finished (or hadn't finished) | left</li>
+                <li>3. had never tried | visited</li>
+                <li>4. had bought | entered</li>
+                <li>5. was | had not passed (or hadn't passed)</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- EXERCISE 3: CORRECT THE MISTAKES -->
+    <div class="exercise">
+        <div class="exercise-title">3. Correct the mistakes.</div>
+        <div class="q-item">1. I am used to wake up early now. <br>→ <input type="text" class="wide-input" id="ex3_1"></div>
+        <div class="q-item">2. She didn’t used to drink coffee in the morning. <br>→ <input type="text" class="wide-input" id="ex3_2"></div>
+        <div class="q-item">3. Are you used to live in a big city? <br>→ <input type="text" class="wide-input" id="ex3_3"></div>
+        <div class="q-item">4. He used to playing football every Saturday. <br>→ <input type="text" class="wide-input" id="ex3_4"></div>
+        <div class="q-item">5. We are getting use to the cold weather. <br>→ <input type="text" class="wide-input" id="ex3_5"></div>
+
+        <div class="mark-display">Mark: <span id="mark3">_</span>/5</div>
+        <div class="btn-container">
+            <button onclick="checkEx3()">Check Answers</button>
+            <button onclick="toggleAnswer('ans3')">Show/Hide Answers</button>
+        </div>
+        <div class="answer-key" id="ans3">
+            <strong>Answers:</strong>
+            <ul>
+                <li>1. I am used to waking up early now.</li>
+                <li>2. She didn't use to drink coffee in the morning.</li>
+                <li>3. Are you used to living in a big city?</li>
+                <li>4. He used to play football every Saturday.</li>
+                <li>5. We are getting used to the cold weather.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- EXERCISE 4: PRESENT PERFECT VS CONTINUOUS -->
+    <div class="exercise">
+        <div class="exercise-title">4. Complete with the correct form: Present Perfect or Present Perfect Continuous.</div>
+        <div class="q-item">1. They <input type="text" id="ex4_1" class="med-input"> (play) video games since morning.</div>
+        <div class="q-item">2. She <input type="text" id="ex4_2" class="med-input"> (already / lose) her house keys.</div>
+        <div class="q-item">3. We <input type="text" id="ex4_3" class="med-input"> (wait) for the bus for forty minutes.</div>
+        <div class="q-item">4. Mark <input type="text" id="ex4_4" class="med-input"> (never / ride) a motorcycle before.</div>
+        <div class="q-item">5. He <input type="text" id="ex4_5" class="med-input"> (work) on this art project all week.</div>
+
+        <div class="mark-display">Mark: <span id="mark4">_</span>/5</div>
+        <div class="btn-container">
+            <button onclick="checkEx4()">Check Answers</button>
+            <button onclick="toggleAnswer('ans4')">Show/Hide Answers</button>
+        </div>
+        <div class="answer-key" id="ans4">
+            <strong>Answers:</strong>
+            <ul>
+                <li>1. have been playing / 've been playing</li>
+                <li>2. has already lost</li>
+                <li>3. have been waiting / 've been waiting</li>
+                <li>4. has never ridden</li>
+                <li>5. has been working</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- EXERCISE 5: FUTURE CONTINUOUS VS FUTURE PERFECT -->
+    <div class="exercise">
+        <div class="exercise-title">5. Fill in the blanks with the correct option: Future Continuous or Future Perfect.</div>
+        <div class="q-item">1. At this time next month, we <input type="text" id="ex5_1" class="med-input"> (relax) on a beach in Spain.</div>
+        <div class="q-item">2. By Friday afternoon, they <input type="text" id="ex5_2" class="med-input"> (repair) the bridge.</div>
+        <div class="q-item">3. At 9 p.m. tonight, he <input type="text" id="ex5_3" class="med-input"> (watch) the championship match.</div>
+        <div class="q-item">4. By the end of this semester, I <input type="text" id="ex5_4" class="med-input"> (pass) all my exams.</div>
+        <div class="q-item">5. At noon tomorrow, the plane <input type="text" id="ex5_5" class="med-input"> (land) in London.</div>
+
+        <div class="mark-display">Mark: <span id="mark5">_</span>/5</div>
+        <div class="btn-container">
+            <button onclick="checkEx5()">Check Answers</button>
+            <button onclick="toggleAnswer('ans5')">Show/Hide Answers</button>
+        </div>
+        <div class="answer-key" id="ans5">
+            <strong>Answers:</strong>
+            <ul>
+                <li>1. will be relaxing</li>
+                <li>2. will have repaired</li>
+                <li>3. will be watching</li>
+                <li>4. will have passed</li>
+                <li>5. will be landing (or will land / will have landed depending on timeframe parsing, but 'will be landing' captures the specific ongoing marker best)</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- EXERCISE 6: SECOND CONDITIONAL / WISH -->
+    <div class="exercise">
+        <div class="exercise-title">6. Complete the sentences about imaginary situations (Second Conditional / I wish / If only).</div>
+        <div class="q-item">1. If I <input type="text" id="ex6_1_1"> (have) his address, I <input type="text" id="ex6_1_2"> (send) him a postcard.</div>
+        <div class="q-item">2. If she <input type="text" id="ex6_2_1"> (be) more polite, people <input type="text" id="ex6_2_2" class="med-input"> (not dislike) her.</div>
+        <div class="q-item">3. If we <input type="text" id="ex6_3_1"> (own) a car, we <input type="text" id="ex6_3_2"> (travel) around the country.</div>
+        <div class="q-item">4. I wish I <input type="text" id="ex6_4"> (speak) fluent Spanish nowadays.</div>
+        <div class="q-item">5. If only we <input type="text" id="ex6_5"> (can) fly like birds.</div>
+
+        <div class="mark-display">Mark: <span id="mark6">_</span>/5</div>
+        <div class="btn-container">
+            <button onclick="checkEx6()">Check Answers</button>
+            <button onclick="toggleAnswer('ans6')">Show/Hide Answers</button>
+        </div>
+        <div class="answer-key" id="ans6">
+            <strong>Answers:</strong>
+            <ul>
+                <li>1. had | would send</li>
+                <li>2. were (or was) | wouldn't dislike (or would not dislike)</li>
+                <li>3. owned | would travel</li>
+                <li>4. spoke</li>
+                <li>5. could</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- EXERCISE 7: QUANTIFIERS -->
+    <div class="exercise">
+        <div class="exercise-title">7. Choose the correct quantifier: much, many, a few, few, a little, little, some, any.</div>
+        <div class="q-item">1. There were <input type="text" id="ex7_1"> plates on the buffet table, so some guests had to wait.</div>
+        <div class="q-item">2. He has <input type="text" id="ex7_2"> patience, but he tries his best to stay calm.</div>
+        <div class="q-item">3. We didn’t make <input type="text" id="ex7_3"> mistakes during our musical performance.</div>
+        <div class="q-item">4. I just need <input type="text" id="ex7_4"> dollars to buy this notebook.</div>
+        <div class="q-item">5. Are there <input type="text" id="ex7_5"> clean towels left in the cabinet?</div>
+
+        <div class="mark-display">Mark: <span id="mark7">_</span>/5</div>
+        <div class="btn-container">
+            <button onclick="checkEx7()">Check Answers</button>
+            <button onclick="toggleAnswer('ans7')">Show/Hide Answers</button>
+        </div>
+        <div class="answer-key" id="ans7">
+            <strong>Answers:</strong>
+            <ul>
+                <li>1. few</li>
+                <li>2. little / a little</li>
+                <li>3. many / any</li>
+                <li>4. a few</li>
+                <li>5. any / some</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- EXERCISE 8: PAST MODALS -->
+    <div class="exercise">
+        <div class="exercise-title">8. Complete the sentences using: must have, might have / could have, should have, can’t have.</div>
+        <div class="q-item">1. She <input type="text" id="ex8_1" class="med-input"> (leave) her keys at work — her bag is empty.</div>
+        <div class="q-item">2. You <input type="text" id="ex8_2" class="med-input"> (warn) us earlier about the storm.</div>
+        <div class="q-item">3. He <input type="text" id="ex8_3" class="med-input"> (drop) his ring in the yard; it's very dark out there.</div>
+        <div class="q-item">4. They <input type="text" id="ex8_4" class="med-input"> (go) out — their car is still in the driveway.</div>
+        <div class="q-item">5. I <input type="text" id="ex8_5" class="med-input"> (lose) my umbrella on the train.</div>
+
+        <div class="mark-display">Mark: <span id="mark8">_</span>/5</div>
+        <div class="btn-container">
+            <button onclick="checkEx8()">Check Answers</button>
+            <button onclick="toggleAnswer('ans8')">Show/Hide Answers</button>
+        </div>
+        <div class="answer-key" id="ans8">
+            <strong>Answers:</strong>
+            <ul>
+                <li>1. must have left</li>
+                <li>2. should have warned</li>
+                <li>3. might have dropped / could have dropped</li>
+                <li>4. can't have gone</li>
+                <li>5. might have lost / must have lost / could have lost</li>
+            </ul>
+        </div>
+    </div>
+
+</div>
+
+<script>
+    function clean(str) {
+        return str.trim().toLowerCase().replace(/’/g, "'").replace(/\s+/g, ' ');
+    }
+
+    function toggleAnswer(id) {
+        var el = document.getElementById(id);
+        el.style.display = (el.style.display === 'block') ? 'none' : 'block';
+    }
+
+    function setVisual(id, isCorrect) {
+        var el = document.getElementById(id);
+        if(!el) return;
+        if(isCorrect) el.className = 'correct';
+        else el.className = 'incorrect';
+    }
+
+    function checkEx1() {
+        let score = 0;
+        let answers = ['A', 'C', 'B', 'B', 'C'];
+        for(let i=1; i<=5; i++) {
+            let radios = document.getElementsByName('q1_'+i);
+            let selected = "";
+            for(let r of radios) { if(r.checked) selected = r.value; }
+            if(selected === answers[i-1]) score++;
+        }
+        document.getElementById('mark1').innerText = score;
+    }
+
+    function checkEx2() {
+        let score = 0;
+        
+        let v1_1 = clean(document.getElementById('ex2_1_1').value);
+        let v1_2 = clean(document.getElementById('ex2_1_2').value);
+        if(v1_1 === 'arrived' && v1_2 === 'had already packed') { score++; setVisual('ex2_1_1', true); setVisual('ex2_1_2', true); } else { setVisual('ex2_1_1', false); setVisual('ex2_1_2', false); }
+
+        let v2_1 = clean(document.getElementById('ex2_2_1').value);
+        let v2_2 = clean(document.getElementById('ex2_2_2').value);
+        if((v2_1 === 'had not finished' || v2_1 === "hadn't finished") && v2_2 === 'left') { score++; setVisual('ex2_2_1', true); setVisual('ex2_2_2', true); } else { setVisual('ex2_2_1', false); setVisual('ex2_2_2', false); }
+
+        let v3_1 = clean(document.getElementById('ex2_3_1').value);
+        let v3_2 = clean(document.getElementById('ex2_3_2').value);
+        if(v3_1 === 'had never tried' && v3_2 === 'visited') { score++; setVisual('ex2_3_1', true); setVisual('ex2_3_2', true); } else { setVisual('ex2_3_1', false); setVisual('ex2_3_2', false); }
+
+        let v4_1 = clean(document.getElementById('ex2_4_1').value);
+        let v4_2 = clean(document.getElementById('ex2_4_2').value);
+        if(v4_1 === 'had bought' && v4_2 === 'entered') { score++; setVisual('ex2_4_1', true); setVisual('ex2_4_2', true); } else { setVisual('ex2_4_1', false); setVisual('ex2_4_2', false); }
+
+        let v5_1 = clean(document.getElementById('ex2_5_1').value);
+        let v5_2 = clean(document.getElementById('ex2_5_2').value);
+        if(v5_1 === 'was' && (v5_2 === 'had not passed' || v5_2 === "hadn't passed")) { score++; setVisual('ex2_5_1', true); setVisual('ex2_5_2', true); } else { setVisual('ex2_5_1', false); setVisual('ex2_5_2', false); }
+
+        document.getElementById('mark2').innerText = score;
+    }
+
+    function checkEx3() {
+        let score = 0;
+        let v1 = clean(document.getElementById('ex3_1').value).replace(/\./g, "");
+        if(v1 === "i am used to waking up early now") { score++; setVisual('ex3_1', true); } else setVisual('ex3_1', false);
+
+        let v2 = clean(document.getElementById('ex3_2').value).replace(/\./g, "");
+        if(v2 === "she didn't use to drink coffee in the morning" || v2 === "she did not use to drink coffee in the morning") { score++; setVisual('ex3_2', true); } else setVisual('ex3_2', false);
+
+        let v3 = clean(document.getElementById('ex3_3').value).replace(/\?/g, "");
+        if(v3 === "are you used to living in a big city") { score++; setVisual('ex3_3', true); } else setVisual('ex3_3', false);
+
+        let v4 = clean(document.getElementById('ex3_4').value).replace(/\./g, "");
+        if(v4 === "he used to play football every saturday") { score++; setVisual('ex3_4', true); } else setVisual('ex3_4', false);
+
+        let v5 = clean(document.getElementById('ex3_5').value).replace(/\./g, "");
+        if(v5 === "we are getting used to the cold weather") { score++; setVisual('ex3_5', true); } else setVisual('ex3_5', false);
+
+        document.getElementById('mark3').innerText = score;
+    }
+
+    function checkEx4() {
+        let score = 0;
+        let v1 = clean(document.getElementById('ex4_1').value);
+        if(v1 === "have been playing" || v1 === "'ve been playing") { score++; setVisual('ex4_1', true); } else setVisual('ex4_1', false);
+
+        let v2 = clean(document.getElementById('ex4_2').value);
+        if(v2 === "has already lost") { score++; setVisual('ex4_2', true); } else setVisual('ex4_2', false);
+
+        let v3 = clean(document.getElementById('ex4_3').value);
+        if(v3 === "have been waiting" || v3 === "'ve been waiting") { score++; setVisual('ex4_3', true); } else setVisual('ex4_3', false);
+
+        let v4 = clean(document.getElementById('ex4_4').value);
+        if(v4 === "has never ridden") { score++; setVisual('ex4_4', true); } else setVisual('ex4_4', false);
+
+        let v5 = clean(document.getElementById('ex4_5').value);
+        if(v5 === "has been working") { score++; setVisual('ex4_5', true); } else setVisual('ex4_5', false);
+
+        document.getElementById('mark4').innerText = score;
+    }
+
+    function checkEx5() {
+        let score = 0;
+        let v1 = clean(document.getElementById('ex5_1').value);
+        if(v1 === "will be relaxing") { score++; setVisual('ex5_1', true); } else setVisual('ex5_1', false);
+
+        let v2 = clean(document.getElementById('ex5_2').value);
+        if(v2 === "will have repaired") { score++; setVisual('ex5_2', true); } else setVisual('ex5_2', false);
+
+        let v3 = clean(document.getElementById('ex5_3').value);
+        if(v3 === "will be watching") { score++; setVisual('ex5_3', true); } else setVisual('ex5_3', false);
+
+        let v4 = clean(document.getElementById('ex5_4').value);
+        if(v4 === "will have passed") { score++; setVisual('ex5_4', true); } else setVisual('ex5_4', false);
+
+        let v5 = clean(document.getElementById('ex5_5').value);
+        if(v5 === "will be landing" || v5 === "will have landed" || v5 === "will land") { score++; setVisual('ex5_5', true); } else setVisual('ex5_5', false);
+
+        document.getElementById('mark5').innerText = score;
+    }
+
+    function checkEx6() {
+        let score = 0;
+        let v1_1 = clean(document.getElementById('ex6_1_1').value);
+        let v1_2 = clean(document.getElementById('ex6_1_2').value);
+        if(v1_1 === "had" && v1_2 === "would send") { score++; setVisual('ex6_1_1', true); setVisual('ex6_1_2', true); } else { setVisual('ex6_1_1', false); setVisual('ex6_1_2', false); }
+
+        let v2_1 = clean(document.getElementById('ex6_2_1').value);
+        let v2_2 = clean(document.getElementById('ex6_2_2').value);
+        if((v2_1 === "were" || v2_1 === "was") && (v2_2 === "wouldn't dislike" || v2_2 === "would not dislike")) { score++; setVisual('ex6_2_1', true); setVisual('ex6_2_2', true); } else { setVisual('ex6_2_1', false); setVisual('ex6_2_2', false); }
+
+        let v3_1 = clean(document.getElementById('ex6_3_1').value);
+        let v3_2 = clean(document.getElementById('ex6_3_2').value);
+        if(v3_1 === "owned" && v3_2 === "would travel") { score++; setVisual('ex6_3_1', true); setVisual('ex6_3_2', true); } else { setVisual('ex6_3_1', false); setVisual('ex6_3_2', false); }
+
+        let v4 = clean(document.getElementById('ex6_4').value);
+        if(v4 === "spoke") { score++; setVisual('ex6_4', true); } else setVisual('ex6_4', false);
+
+        let v5 = clean(document.getElementById('ex6_5').value);
+        if(v5 === "could") { score++; setVisual('ex6_5', true); } else setVisual('ex6_5', false);
+
+        document.getElementById('mark6').innerText = score;
+    }
+
+    function checkEx7() {
+        let score = 0;
+        let v1 = clean(document.getElementById('ex7_1').value);
+        if(v1 === "few") { score++; setVisual('ex7_1', true); } else setVisual('ex7_1', false);
+
+        let v2 = clean(document.getElementById('ex7_2').value);
+        if(v2 === "little" || v2 === "a little" || v2 === "some") { score++; setVisual('ex7_2', true); } else setVisual('ex7_2', false);
+
+        let v3 = clean(document.getElementById('ex7_3').value);
+        if(v3 === "many" || v3 === "any") { score++; setVisual('ex7_3', true); } else setVisual('ex7_3', false);
+
+        let v4 = clean(document.getElementById('ex7_4').value);
+        if(v4 === "a few") { score++; setVisual('ex7_4', true); } else setVisual('ex7_4', false);
+
+        let v5 = clean(document.getElementById('ex7_5').value);
+        if(v5 === "any" || v5 === "some") { score++; setVisual('ex7_5', true); } else setVisual('ex7_5', false);
+
+        document.getElementById('mark7').innerText = score;
+    }
+
+    function checkEx8() {
+        let score = 0;
+        let v1 = clean(document.getElementById('ex8_1').value);
+        if(v1 === "must have left") { score++; setVisual('ex8_1', true); } else setVisual('ex8_1', false);
+
+        let v2 = clean(document.getElementById('ex8_2').value);
+        if(v2 === "should have warned") { score++; setVisual('ex8_2', true); } else setVisual('ex8_2', false);
+
+        let v3 = clean(document.getElementById('ex8_3').value);
+        if(v3 === "might have dropped" || v3 === "could have dropped") { score++; setVisual('ex8_3', true); } else setVisual('ex8_3', false);
+
+        let v4 = clean(document.getElementById('ex8_4').value);
+        if(v4 === "can't have gone" || v4 === "cannot have gone") { score++; setVisual('ex8_4', true); } else setVisual('ex8_4', false);
+
+        let v5 = clean(document.getElementById('ex8_5').value);
+        if(v5 === "might have lost" || v5 === "must have lost" || v5 === "could have lost") { score++; setVisual('ex8_5', true); } else setVisual('ex8_5', false);
+
+        document.getElementById('mark8').innerText = score;
+    }
+</script>
+
+</body>
+</html>
